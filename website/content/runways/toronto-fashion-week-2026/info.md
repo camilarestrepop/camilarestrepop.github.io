@@ -13,7 +13,9 @@ name es: Toronto Fashion Week 2026
 order: 3
 
 --- ENGLISH ---
-The next runway. Details and photographs are coming soon.
+Fashion Art Toronto · November 28, 2026 · Old City Hall, Toronto. Publish all eight approved photographs in runway order, with the captions from the lookbook.
+Photography @cosplay_; editing @mio_mak.
 
 --- ESPAÑOL ---
-La próxima pasarela. Los detalles y las fotografías llegan muy pronto.
+Fashion Art Toronto · November 28, 2026 · Old City Hall, Toronto. Publish all eight approved photographs in runway order, with the captions from the lookbook.
+Photography @cosplay_; editing @mio_mak.
